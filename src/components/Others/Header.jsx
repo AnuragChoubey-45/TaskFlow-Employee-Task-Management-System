@@ -1,7 +1,6 @@
 import { useNavigate } from "react-router-dom"; // Import useNavigate for routing
 
 const Header=({data, onLogout})=>{
-    console.log("Header data:", data);
     const username = data ? data.firstName : "abs";
     const navigate = useNavigate(); // Initialize navigation hook
     

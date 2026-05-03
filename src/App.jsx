@@ -20,9 +20,6 @@ function App() {
     return authdata.employees.find((e) => e.email === user.data?.email);
   }, [user, authdata]);
 
-  console.log('loggedInuserdata:', loggedInuserdata);
-  console.log(authdata?.employees);
-
   const handlelogin = (email, password) => {
     if (email === "admin@me.com" && password == '123') {
       setuser({ role: 'admin' });

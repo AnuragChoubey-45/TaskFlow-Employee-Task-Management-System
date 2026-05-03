@@ -1,11 +1,16 @@
 @import "tailwindcss";
-* {
+body {
+    background-color: black;
     color: #fff;
 }
 
-body {
-    background-color: black;
+input,
+textarea,
+select,
+button {
+    color: inherit;
 }
+
 #TaskList::-webkit-scrollbar{
     display: none;
 }

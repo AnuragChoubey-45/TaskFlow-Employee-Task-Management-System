@@ -99,7 +99,8 @@ const AdminDashboard = ({ onLogout }) => {
                                     name="title"
                                     value={formData.title}
                                     onChange={handleChange}
-                                    className="bg-white text-black px-3 py-2 rounded border placeholder-gray-600 w-full focus:outline-none focus:ring-2 focus:ring-green-500" 
+                                    className="bg-white text-black caret-black px-3 py-2 rounded border placeholder-gray-600 w-full focus:outline-none focus:ring-2 focus:ring-green-500" 
+                                    style={{ color: '#000', caretColor: '#000' }}
                                     type="text" 
                                     placeholder="Enter task title" 
                                 />
@@ -111,7 +112,8 @@ const AdminDashboard = ({ onLogout }) => {
                                     name="description"
                                     value={formData.description}
                                     onChange={handleChange}
-                                    className="bg-white text-black px-3 py-2 rounded border placeholder-gray-600 w-full focus:outline-none focus:ring-2 focus:ring-green-500 resize-none h-24" 
+                                    className="bg-white text-black caret-black px-3 py-2 rounded border placeholder-gray-600 w-full focus:outline-none focus:ring-2 focus:ring-green-500 resize-none h-24" 
+                                    style={{ color: '#000', caretColor: '#000' }}
                                     placeholder="Enter task details"
                                 ></textarea>
                             </div>
@@ -122,7 +124,8 @@ const AdminDashboard = ({ onLogout }) => {
                                     name="date"
                                     value={formData.date}
                                     onChange={handleChange}
-                                    className="bg-white text-black px-3 py-2 rounded border w-full focus:outline-none focus:ring-2 focus:ring-green-500" 
+                                    className="bg-white text-black caret-black px-3 py-2 rounded border w-full focus:outline-none focus:ring-2 focus:ring-green-500" 
+                                    style={{ color: '#000', caretColor: '#000' }}
                                     type="date" 
                                 />
                             </div>
@@ -133,7 +136,8 @@ const AdminDashboard = ({ onLogout }) => {
                                     name="assignTo"
                                     value={formData.assignTo}
                                     onChange={handleChange}
-                                    className="bg-white text-black px-3 py-2 rounded border w-full focus:outline-none focus:ring-2 focus:ring-green-500"
+                                    className="bg-white text-black caret-black px-3 py-2 rounded border w-full focus:outline-none focus:ring-2 focus:ring-green-500"
+                                    style={{ color: '#000' }}
                                 >
                                     <option value="">Select an employee</option>
                                     {authData?.employees?.map(emp => (
@@ -150,7 +154,8 @@ const AdminDashboard = ({ onLogout }) => {
                                     name="category"
                                     value={formData.category}
                                     onChange={handleChange}
-                                    className="bg-white text-black px-3 py-2 rounded border w-full focus:outline-none focus:ring-2 focus:ring-green-500"
+                                    className="bg-white text-black caret-black px-3 py-2 rounded border w-full focus:outline-none focus:ring-2 focus:ring-green-500"
+                                    style={{ color: '#000' }}
                                 >
                                     <option value="">Select category</option>
                                     <option value="Development">Development</option>
