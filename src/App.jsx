@@ -26,7 +26,7 @@ function App() {
 
       localStorage.setItem(
         'loggedInuser',
-        JSON.stringify({ role: 'admin' }) // ✅ add this
+        JSON.stringify({ role: 'admin' }) 
       );
     }
 

@@ -63,6 +63,11 @@ const AdminDashboard = ({ onLogout }) => {
         // Save back to localStorage
         localStorage.setItem("employees", JSON.stringify(employees));
 
+        // Refresh context to update all components
+        if (authData?.refreshData) {
+            authData.refreshData();
+        }
+
         setMessage(`Task assigned to ${employees[employeeIndex].firstName} successfully!`);
         setFormData({
             title: "",

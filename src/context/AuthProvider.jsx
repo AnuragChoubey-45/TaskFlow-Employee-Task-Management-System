@@ -1,9 +1,9 @@
-import { useState } from "react"
+import { useState, useCallback } from "react"
 import { getlocalstorage, setlocalstorage } from "../utils/localStorage";
 import { AuthContext } from "./AuthContext.jsx";
 
 const AuthProvider = ({ children }) => {
-    const [userData] = useState(() => {
+    const [userData, setUserData] = useState(() => {
         if (typeof window === "undefined") {
             return null;
         }
@@ -15,8 +15,17 @@ const AuthProvider = ({ children }) => {
         return getlocalstorage();
     });
 
+    const refreshData = useCallback(() => {
+        setUserData(getlocalstorage());
+    }, []);
+
+    const value = {
+        ...userData,
+        refreshData
+    };
+
     return (
-        <AuthContext.Provider value={userData}>
+        <AuthContext.Provider value={value}>
             {children}
         </AuthContext.Provider>
     );
